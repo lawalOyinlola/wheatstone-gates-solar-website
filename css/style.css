@@ -4,6 +4,12 @@
 
 html, body { margin: 0; padding: 0; background: #0A0C10; }
 body { font-family: 'Sora', sans-serif; }
+
+/* The quote form toggles `hidden` on elements that also carry an inline
+   `style="display: ..."` (needed for their flex layout when shown). An
+   inline style always beats the UA stylesheet's default [hidden] rule, so
+   without this !important override every step would render at once. */
+[hidden] { display: none !important; }
 a { color: #E11919; text-decoration: none; }
 a:hover { color: #FF524E; }
 ::selection { background: #E11919; color: #0A0C10; }
