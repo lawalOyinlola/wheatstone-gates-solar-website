@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get a quote — Wheatstone Gates</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div style="background: #0A0C10; color: #F4EFE6; font-family: 'Sora', sans-serif; overflow-x: hidden; min-height: 100vh">
+
+  <!-- NAV -->
+  <header class="ws-header" style="position: fixed; top: 0; left: 0; right: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; padding: 20px 48px; background: linear-gradient(180deg, rgba(10,12,16,.85), rgba(10,12,16,0)); backdrop-filter: blur(6px)">
+    <a href="index.html" style="display: flex; align-items: center; gap: 12px; color: #F4EFE6">
+      <img src="assets/logo-mark.png" alt="Wheatstone Gates logo" style="height: 30px; width: auto; display: block">
+      <span style="display: flex; align-items: baseline; gap: 10px">
+        <span style="font-family: 'Instrument Serif', serif; font-size: 24px; letter-spacing: .5px">Wheatstone Gates</span>
+        <span style="font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: #E11919">Solar</span>
+      </span>
+    </a>
+    <nav class="ws-nav" aria-label="Primary" style="display: flex; align-items: center; gap: 36px; font-size: 12px; letter-spacing: 2.5px; text-transform: uppercase">
+      <a href="index.html" style="color: #F4EFE6">Home</a>
+      <a href="about.html" style="color: #F4EFE6">About</a>
+      <a href="projects.html" style="color: #F4EFE6">Projects</a>
+      <a href="products.html" style="color: #F4EFE6">Products</a>
+      <a href="contact.html" class="btn-solid" aria-current="page" style="color: #0A0C10; background: #E11919; padding: 12px 22px; border-radius: 100px; font-weight: 600">Get a quote</a>
+    </nav>
+  </header>
+
+  <!-- HERO + CONVERSATIONAL FORM -->
+  <section class="ws-quote-grid" style="position: relative; max-width: 1280px; margin: 0 auto; padding: 220px 48px 140px; display: grid; grid-template-columns: 1fr 1.15fr; gap: 96px; align-items: start">
+    <div style="position: absolute; top: -20%; right: -10%; width: 50vw; height: 50vw; pointer-events: none; background: radial-gradient(circle, rgba(225,25,25,.12) 0%, rgba(225,25,25,0) 60%)"></div>
+
+    <div>
+      <p data-reveal style="margin: 0 0 20px; font-size: 12px; letter-spacing: 4px; text-transform: uppercase; color: #E11919">Get a quote</p>
+      <h1 data-reveal data-reveal-delay="120" style="position: relative; margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(44px, 5.5vw, 80px); line-height: 1.05; text-wrap: balance">A few quick questions about <em style="color: #E11919">your power</em>.</h1>
+      <p data-reveal data-reveal-delay="240" style="margin: 28px 0 48px; font-size: 15px; font-weight: 300; line-height: 1.8; color: #98A0AD">One at a time — it takes about a minute. We'll reply with a free, line-by-line quote within 48 hours.</p>
+
+      <div data-reveal data-reveal-delay="300" style="display: flex; flex-direction: column; gap: 28px">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <span style="font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: #98A0AD">Call or WhatsApp</span>
+          <a href="tel:+2348000000000" style="font-family: 'Instrument Serif', serif; font-size: 26px; color: #F4EFE6">+234 800 000 0000</a>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <span style="font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: #98A0AD">Email</span>
+          <a href="mailto:hello@wheatstonegates.com" style="font-family: 'Instrument Serif', serif; font-size: 26px; color: #F4EFE6">hello@wheatstonegates.com</a>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <span style="font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: #98A0AD">Office</span>
+          <span style="font-family: 'Instrument Serif', serif; font-size: 26px; color: #F4EFE6">Lagos, Nigeria</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONVERSATIONAL CARD -->
+    <div class="ws-card" data-reveal data-reveal-delay="200" role="form" aria-label="Quote request" style="position: relative; background: #0D1015; border: 1px solid rgba(244,239,230,.1); border-radius: 6px; padding: 44px 44px 40px; min-height: 460px; display: flex; flex-direction: column">
+
+      <!-- PROGRESS -->
+      <div id="qf-progress" style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 40px">
+        <span style="font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: #98A0AD">Step <span id="qf-step-label">01</span> <span style="color: #5C6470">/ 05</span></span>
+        <div role="progressbar" aria-label="Quote progress" aria-valuemin="1" aria-valuemax="5" id="qf-progressbar" aria-valuenow="1" style="flex: 1; margin-left: 20px; height: 3px; border-radius: 100px; background: rgba(244,239,230,.1); overflow: hidden">
+          <div id="qf-progress-fill" style="height: 100%; width: 20%; background: #E11919; border-radius: 100px; transition: width .5s cubic-bezier(.16,1,.3,1)"></div>
+        </div>
+      </div>
+
+      <div id="qf-steps">
+        <!-- STEP 1: NAME -->
+        <div class="qf-step" data-step="0" style="display: flex; flex-direction: column; gap: 24px; animation: ws-stepin .5s cubic-bezier(.16,1,.3,1)">
+          <div>
+            <div style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 18px; color: #E11919; margin-bottom: 14px">01</div>
+            <h2 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(28px, 3vw, 40px); line-height: 1.15">First — what should we call you?</h2>
+          </div>
+          <input type="text" id="qf-name" class="field-input" autofocus aria-label="Your name" placeholder="Type your name…" style="background: transparent; border: none; border-bottom: 1px solid rgba(244,239,230,.2); padding: 12px 0; color: #F4EFE6; font-family: 'Instrument Serif', serif; font-size: 30px; outline: none">
+        </div>
+
+        <!-- STEP 2: PHONE -->
+        <div class="qf-step" data-step="1" hidden style="display: flex; flex-direction: column; gap: 24px; animation: ws-stepin .5s cubic-bezier(.16,1,.3,1)">
+          <div>
+            <div style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 18px; color: #E11919; margin-bottom: 14px">02</div>
+            <h2 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(28px, 3vw, 40px); line-height: 1.15">Nice to meet you, <span id="qf-name-echo">friend</span>. What's the best number to reach you?</h2>
+            <p style="margin: 12px 0 0; font-size: 13px; font-weight: 300; color: #98A0AD">We'll use it for a call or WhatsApp — nothing else.</p>
+          </div>
+          <input type="tel" id="qf-phone" class="field-input" aria-label="Your phone number" placeholder="+234 800 000 0000" style="background: transparent; border: none; border-bottom: 1px solid rgba(244,239,230,.2); padding: 12px 0; color: #F4EFE6; font-family: 'Instrument Serif', serif; font-size: 30px; outline: none">
+        </div>
+
+        <!-- STEP 3: EMAIL -->
+        <div class="qf-step" data-step="2" hidden style="display: flex; flex-direction: column; gap: 24px; animation: ws-stepin .5s cubic-bezier(.16,1,.3,1)">
+          <div>
+            <div style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 18px; color: #E11919; margin-bottom: 14px">03</div>
+            <h2 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(28px, 3vw, 40px); line-height: 1.15">And where should we send your quote?</h2>
+          </div>
+          <input type="email" id="qf-email" class="field-input" aria-label="Your email address" placeholder="you@example.com" style="background: transparent; border: none; border-bottom: 1px solid rgba(244,239,230,.2); padding: 12px 0; color: #F4EFE6; font-family: 'Instrument Serif', serif; font-size: 30px; outline: none">
+        </div>
+
+        <!-- STEP 4: NEED -->
+        <div class="qf-step" data-step="3" hidden style="display: flex; flex-direction: column; gap: 24px; animation: ws-stepin .5s cubic-bezier(.16,1,.3,1)">
+          <div>
+            <div style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 18px; color: #E11919; margin-bottom: 14px">04</div>
+            <h2 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(28px, 3vw, 40px); line-height: 1.15">What are we powering?</h2>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 12px">
+            <button type="button" data-need="Home" aria-pressed="false" style="display: flex; align-items: center; justify-content: space-between; text-align: left; background: transparent; color: #F4EFE6; border: 1px solid rgba(244,239,230,.2); padding: 18px 22px; border-radius: 6px; font-family: 'Sora', sans-serif; font-size: 16px; cursor: pointer">A home <span style="font-family: 'Instrument Serif', serif; font-style: italic; opacity: .7">A</span></button>
+            <button type="button" data-need="Business" aria-pressed="false" style="display: flex; align-items: center; justify-content: space-between; text-align: left; background: transparent; color: #F4EFE6; border: 1px solid rgba(244,239,230,.2); padding: 18px 22px; border-radius: 6px; font-family: 'Sora', sans-serif; font-size: 16px; cursor: pointer">A business or facility <span style="font-family: 'Instrument Serif', serif; font-style: italic; opacity: .7">B</span></button>
+            <button type="button" data-need="Other" aria-pressed="false" style="display: flex; align-items: center; justify-content: space-between; text-align: left; background: transparent; color: #F4EFE6; border: 1px solid rgba(244,239,230,.2); padding: 18px 22px; border-radius: 6px; font-family: 'Sora', sans-serif; font-size: 16px; cursor: pointer">Something else <span style="font-family: 'Instrument Serif', serif; font-style: italic; opacity: .7">C</span></button>
+          </div>
+        </div>
+
+        <!-- STEP 5: DETAILS -->
+        <div class="qf-step" data-step="4" hidden style="display: flex; flex-direction: column; gap: 24px; animation: ws-stepin .5s cubic-bezier(.16,1,.3,1)">
+          <div>
+            <div style="font-family: 'Instrument Serif', serif; font-style: italic; font-size: 18px; color: #E11919; margin-bottom: 14px">05</div>
+            <h2 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(28px, 3vw, 40px); line-height: 1.15">Last one — tell us a little more.</h2>
+            <p style="margin: 12px 0 0; font-size: 13px; font-weight: 300; color: #98A0AD">Location, appliances you want to run, hours of backup you need — whatever helps us size it right.</p>
+          </div>
+          <textarea id="qf-details" class="field-textarea" rows="4" aria-label="Project details" placeholder="Type here…" style="background: #0A0C10; border: 1px solid rgba(244,239,230,.15); border-radius: 6px; padding: 16px; color: #F4EFE6; font-family: 'Sora', sans-serif; font-size: 15px; line-height: 1.6; resize: vertical; outline: none"></textarea>
+        </div>
+      </div>
+
+      <!-- NAV BUTTONS -->
+      <div id="qf-nav" style="margin-top: auto; padding-top: 36px; display: flex; align-items: center; justify-content: space-between">
+        <button type="button" id="qf-back" class="step-back" style="background: none; border: none; color: #3A414C; font-family: 'Sora', sans-serif; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; cursor: default; padding: 8px 0">← Back</button>
+        <div style="display: flex; align-items: center; gap: 18px">
+          <span class="ws-enter-hint" style="font-size: 12px; font-weight: 300; color: #5C6470">press Enter ↵</span>
+          <button type="button" id="qf-next" class="btn-solid" style="background: #E11919; color: #0A0C10; border: none; padding: 14px 30px; border-radius: 100px; font-family: 'Sora', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; cursor: pointer">Next</button>
+        </div>
+      </div>
+
+      <!-- SUCCESS -->
+      <div id="qf-success" hidden style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; flex: 1; padding: 40px 0; animation: ws-stepin .5s cubic-bezier(.16,1,.3,1)">
+        <div style="font-family: 'Instrument Serif', serif; font-size: 44px; color: #E11919">Thank you, <span id="qf-success-name">friend</span>.</div>
+        <p style="margin: 0; max-width: 380px; font-size: 15px; font-weight: 300; line-height: 1.7; color: #98A0AD">Your request is in. We'll get back to you within 48 hours with your free, line-by-line quote.</p>
+        <button type="button" id="qf-reset" class="btn-outline" style="margin-top: 12px; background: none; border: 1px solid rgba(244,239,230,.3); color: #F4EFE6; padding: 12px 28px; border-radius: 100px; font-family: 'Sora', sans-serif; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer">Start over</button>
+        <p style="margin: 8px 0 0; font-size: 12px; color: #5C6470">Prefer chat? <a href="https://wa.me/2348000000000" target="_blank">Message us on WhatsApp</a></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="ws-pad" style="border-top: 1px solid rgba(244,239,230,.08); background: #07090C; padding: 72px 48px 40px">
+    <div class="ws-footer-grid" style="max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px">
+      <div>
+        <div style="display: flex; align-items: center; gap: 10px"><img src="assets/logo-mark.png" alt="" style="height: 28px; width: auto"><span style="font-family: 'Instrument Serif', serif; font-size: 26px">Wheatstone Gates</span></div>
+        <p style="margin: 14px 0 0; max-width: 300px; font-size: 13px; font-weight: 300; line-height: 1.7; color: #98A0AD">Long-lasting solar energy solutions for households and companies across Nigeria.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; font-size: 13px">
+        <div style="font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: #98A0AD; margin-bottom: 6px">Pages</div>
+        <a href="index.html" style="color: #C9CDD6">Home</a>
+        <a href="about.html" style="color: #C9CDD6">About</a>
+        <a href="projects.html" style="color: #C9CDD6">Projects</a>
+        <a href="products.html" style="color: #C9CDD6">Products</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; font-size: 13px">
+        <div style="font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: #98A0AD; margin-bottom: 6px">Contact</div>
+        <a href="tel:+2348000000000" style="color: #C9CDD6">+234 800 000 0000</a>
+        <a href="mailto:hello@wheatstonegates.com" style="color: #C9CDD6">hello@wheatstonegates.com</a>
+        <span style="color: #98A0AD">Lagos, Nigeria</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 12px; font-size: 13px">
+        <div style="font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: #98A0AD; margin-bottom: 6px">Follow</div>
+        <a href="https://www.instagram.com/wheatstonegates" target="_blank" style="color: #C9CDD6">Instagram @wheatstonegates</a>
+        <a href="https://wa.me/2348000000000" target="_blank" style="color: #C9CDD6">WhatsApp</a>
+      </div>
+    </div>
+    <div class="ws-footer-bottom" style="max-width: 1280px; margin: 56px auto 0; padding-top: 24px; border-top: 1px solid rgba(244,239,230,.06); display: flex; justify-content: space-between; font-size: 12px; color: #5C6470">
+      <span>© 2026 Wheatstone Gates. All rights reserved.</span>
+      <span style="font-style: italic; font-family: 'Instrument Serif', serif; font-size: 14px; color: #98A0AD">Power that never sets.</span>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/2348000000000" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp" style="position: fixed; right: 28px; bottom: 28px; z-index: 60; width: 56px; height: 56px; border-radius: 50%; background: #25D366; display: grid; place-items: center; box-shadow: 0 8px 24px rgba(0,0,0,.4)">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="#0A0C10"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.4.2-.9.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4.1.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2 0-.1-.2-.2-.4-.3z"/></svg>
+  </a>
+
+</div>
+<script src="js/site.js"></script>
+<script src="js/quote-form.js"></script>
+</body>
+</html>
